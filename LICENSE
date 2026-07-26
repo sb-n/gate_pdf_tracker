@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 GATE PYQ Viewer contributors
+Copyright (c) 2026 sb-n
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -20,11 +20,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
+----------------------------------------------------------------
 
-Note: this license covers the GATE PYQ Viewer *application code* only. It
-does not grant any rights to third-party PDF content (e.g. GATEOverflow
-compilations) that you may open with this tool -- that content remains
-under whatever terms its own publisher applies. This project does not
-bundle, distribute, or claim any rights over such PDFs; it only provides
-software to organize your own local copies of them.
+Third-Party Content Notice
+
+This license applies only to the source code and other original materials
+contained in this project.
+
+This project is designed to help users organize and view their own locally
+stored PDF files. It does not bundle, distribute, modify, or claim any
+ownership over third-party content, including but not limited to GATEOverflow
+PDF compilations or other copyrighted GATE question collections.
+
+All rights to such third-party content remain with their respective copyright
+holders and are governed by the licenses or terms specified by those publishers.
+Using this software does not grant any rights to copy, redistribute, or reuse
+those materials.
