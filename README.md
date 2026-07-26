@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/&lt;your-github-username&gt;/gate-pyq-viewer/actions/workflows/ci.yml"><img src="https://github.com/&lt;your-github-username&gt;/gate-pyq-viewer/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="https://github.com/sb-n/gate_pdf_tracker/actions/workflows/ci.yml"><img src="https://github.com/sb-n/gate_pdf_tracker/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-blue" alt="Python 3.9+">
 </p>
@@ -55,13 +55,13 @@ cloud, no network calls unless you explicitly ask for one.
 ## Installation
 
 **Option A: download a build** -- grab the latest release for your OS
-from the [Releases page](https://github.com/<your-github-username>/gate-pyq-viewer/releases).
+from the [Releases page](https://github.com/sb-n/gate_pdf_tracker/releases).
 
 **Option B: run from source**
 
 ```bash
-git clone https://github.com/<your-github-username>/gate-pyq-viewer.git
-cd gate-pyq-viewer
+git clone https://github.com/sb-n/gate_pdf_tracker.git
+cd gate_pdf_tracker
 pip install -r requirements.txt
 python main.py
 ```

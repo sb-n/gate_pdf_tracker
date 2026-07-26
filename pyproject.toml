@@ -20,9 +20,9 @@ build = [
 ]
 
 [project.urls]
-Repository = "https://github.com/<your-github-username>/gate-pyq-viewer"
-Issues = "https://github.com/<your-github-username>/gate-pyq-viewer/issues"
-Changelog = "https://github.com/<your-github-username>/gate-pyq-viewer/blob/main/CHANGELOG.md"
+Repository = "https://github.com/sb-n/gate_pdf_tracker"
+Issues = "https://github.com/sb-n/gate_pdf_tracker/issues"
+Changelog = "https://github.com/sb-n/gate_pdf_tracker/blob/main/CHANGELOG.md"
 
 [tool.ruff]
 line-length = 110

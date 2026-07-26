@@ -21,11 +21,11 @@ import urllib.request
 
 logger = logging.getLogger("gate_pyq_viewer")
 
-# Set this once you have a GitHub repo, e.g. "yourname/gate-pyq-viewer".
+# Set once; see .github/workflows/release.yml for the matching publish step.
 # See .github/workflows/release.yml for the matching automated release
 # workflow that builds Windows/macOS/Linux executables and publishes them
 # here whenever you push a version tag.
-UPDATE_REPO = None
+UPDATE_REPO = "sb-n/gate_pdf_tracker"
 
 REQUEST_TIMEOUT_SECONDS = 6
 

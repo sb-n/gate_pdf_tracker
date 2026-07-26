@@ -6,8 +6,8 @@ the process is intentionally lightweight.
 ## Setting up a dev environment
 
 ```bash
-git clone https://github.com/<your-github-username>/gate-pyq-viewer.git
-cd gate-pyq-viewer
+git clone https://github.com/sb-n/gate_pdf_tracker.git
+cd gate_pdf_tracker
 pip install -r requirements.txt
 pip install -r requirements-dev.txt
 python main.py
